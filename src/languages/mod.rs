@@ -1,6 +1,7 @@
 pub mod custom;
 
 pub mod c;
+pub mod cobol;
 pub mod cpp;
 pub mod go;
 pub mod java;
@@ -21,6 +22,7 @@ type Generator = fn() -> &'static str;
 pub fn registry() -> HashMap<&'static str, Generator> { 
     HashMap::from([
         ("--c", c::generate as Generator),
+        ("--cobol", cobol::generate as Generator),
         ("--cpp", cpp::generate),
         ("--go", go::generate),
         ("--java", java::generate),

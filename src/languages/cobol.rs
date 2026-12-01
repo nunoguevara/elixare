@@ -1,0 +1,13 @@
+pub(super) fn generate() -> &'static str {
+r#"IDENTIFICATION DIVISION.
+PROGRAM-ID. MAIN-PROG.
+
+ENVIRONMENT DIVISION.
+
+DATA DIVISION.
+
+PROCEDURE DIVISION.
+    DISPLAY 'Hello world!'.
+    STOP RUN.
+"#
+}
