@@ -1,5 +1,5 @@
 # elixare
-An extensible, convenient, lightweight, and zero dependencies template-based static file generator
+An extensible, convenient, lightweight, and zero dependencies template-based static file + boilerplate generator
 written in Rust.
 
 ![CLI Demo](misc/elixare.gif)
