@@ -1,6 +1,6 @@
 # elixare
-An extensible and lightweight boilerplate generator that also can be used
-out-of-the-box for convenient and control.
+An extensible and lightweight boilerplate generator that can also be used
+out-of-the-box for both convenience and control.
 
 ![GitHub Tag](https://img.shields.io/github/v/tag/nunoguevara/elixare?style=flat-square&label=version)
 ![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/nunoguevara/elixare/release.yml?style=flat-square)
@@ -12,7 +12,7 @@ out-of-the-box for convenient and control.
 - Extension support through source code editing
 
 ## Installation
-For installation, you'd need:
+For the installation, you'll need:
 - Rust compiler
 - cargo
 
