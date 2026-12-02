@@ -1,4 +1,4 @@
-/* You can add or append pub(super) mod your_boilerplate_name; so the register and the progam
+/* You can add or append pub(super) mod your_boilerplate_name; so the register and the program
    recognize it (NECESSARY) */
 pub(super) mod example;
 
