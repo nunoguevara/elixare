@@ -1,7 +1,7 @@
 use crate::languages;
 
 pub fn help() {
-    println!("Usage: boilgen[EXE] [OPTIONS/LANGUAGE] [FILENAME]                               ");
+    println!("Usage: elixare[EXE] [OPTIONS/LANGUAGE] [FILENAME]                               ");
     println!("                                                                                ");
     println!("Options:                                                                        ");
     println!("  --help,         -h    Show help menu                                          ");
@@ -35,7 +35,7 @@ pub fn custom_lang() {
 }
 
 pub fn version() {
-    println!("elixare v0.1.0");
+    println!("elixare v{}", env!("CARGO_PKG_VERSION"));
     println!("(c) 2026 Nuno G. Permana");
     println!("Licensed under Apache License 2.0");
 }

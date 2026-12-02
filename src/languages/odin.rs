@@ -1,5 +1,5 @@
 pub(super) fn generate() -> &'static str {
-r#"packages main
+r#"package main
 
 import "core:fmt"
 
