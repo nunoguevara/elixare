@@ -27,11 +27,10 @@ elixare --js - > script.js
 
 ## Installation
 For the installation, you'll need:
-- Rust compiler
+- rustc (v1.80.0+)
 - cargo
 
 To install it, you can use the following methods below:
-
 ### Cargo
 ```shell
 cargo install elixare
