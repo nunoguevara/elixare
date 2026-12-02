@@ -12,11 +12,11 @@ An extensible, lightweight, and zero-dependency CLI tool for generating individu
 - Minimalist
 - Extension support through source code editing
 
-## Limitations
-This project is currently in the stage of early development. Its core functionality is available, but the project is still evolving.
+## Development Status
+This project is currently in early development. Its core functionality is available, but the project is still evolving.
 
-If you have a feedback or found a bug, you may open an issue or contribute directly. 
-Any forms of contributions are welcome!
+If you have feedback or found a bug, you may open an issue or contribute directly. 
+All forms of contributions are welcome!
 
 ## Installation
 For the installation, you'll need:
