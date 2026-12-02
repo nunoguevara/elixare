@@ -15,12 +15,6 @@ An extensible, lightweight, and zero-dependency CLI tool for generating individu
 - Protection against overwriting existing file
 - Pretty lightweight base build
 
-## Development Status
-This project is currently in early development. Its core functionality is available, but the project is still evolving.
-
-If you have feedback or found a bug, you may open an issue or contribute directly. 
-All forms of contributions are welcome!
-
 ## Installation
 For the installation, you'll need:
 - Rust compiler
@@ -42,3 +36,10 @@ cargo install --path .
 
 ## Extension
 For further info, you may refer to [the manual](./MANUAL.md)
+
+## Development Status
+This project is currently in early development. Its core functionality is available, but the project is still evolving.
+
+If you have feedback or found a bug, you may open an issue or contribute directly. 
+All forms of contributions are welcome!
+
