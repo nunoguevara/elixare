@@ -15,6 +15,16 @@ An extensible, lightweight, and zero-dependency CLI tool for generating individu
 - Protection against overwriting existing file
 - Pretty lightweight base build
 
+## Usage
+You can use it to generate a single file with the chosen template:
+```bash
+elixare --js script.js
+```
+Or pipe it into stdout:
+```bash
+elixare --js -
+```
+
 ## Installation
 For the installation, you'll need:
 - Rust compiler
