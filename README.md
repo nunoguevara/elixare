@@ -17,12 +17,12 @@ An extensible, lightweight, and zero-dependency CLI tool for generating individu
 
 ## Usage
 You can use it to generate a single file with the chosen template:
-```bash
+```shell
 elixare --js script.js
 ```
-Or pipe it into stdout:
-```bash
-elixare --js -
+Or output it into stdout to support piping:
+```shell
+elixare --js - > script.js
 ```
 
 ## Installation
