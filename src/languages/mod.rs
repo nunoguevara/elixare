@@ -46,13 +46,18 @@ pub fn get_generator(language: &str) -> Result<Generator, Status> {
     Err(Status::InvalidLanguage)
 }
 
+pub fn write_stdout(language: &str) -> Result<(), Status> {
+    let source = get_generator(&language)?;
+    
+    print!("{}", source());
+}
+
 pub fn write_file(name: &str, language: &str) -> Result<(), Status> {
     let source = get_generator(&language)?;
 
     let file = match fs::File::create_new(&name) {
         Ok(file) => Ok(file),
         Err(_) => return Err(Status::CreationFailure),
-    
     };
 
     match file?.write_all(source().as_bytes()) {

@@ -30,6 +30,10 @@ pub fn run() -> Result<(), Status> {
     let language: &str = args.get(1).ok_or(Status::InsufficientArgs)?;
     let filename: &str = args.get(2).ok_or(Status::NoName)?;
     
+    if filename == "-" {
+        languages::write_stdout(&language)?;
+    };
+
     languages::write_file(&filename, &language)?;
     return Ok(());
 }
