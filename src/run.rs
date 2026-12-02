@@ -32,6 +32,7 @@ pub fn run() -> Result<(), Status> {
     
     if filename == "-" {
         languages::write_stdout(&language)?;
+        return Ok(());
     };
 
     languages::write_file(&filename, &language)?;
