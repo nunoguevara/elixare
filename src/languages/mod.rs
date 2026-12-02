@@ -9,6 +9,7 @@ pub mod java21;
 pub mod javascript;
 pub mod kotlin;
 pub mod odin;
+pub mod php;
 pub mod python;
 pub mod rust;
 pub mod typescript;
@@ -31,6 +32,7 @@ pub fn registry() -> HashMap<&'static str, Generator> {
         ("--java21", java21::generate),
         ("--js", javascript::generate),
         ("--kotlin", kotlin::generate),
+        ("--php", php::generate),
         ("--python", python::generate),
         ("--odin", odin::generate),
         ("--rust", rust::generate),
