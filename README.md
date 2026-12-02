@@ -5,6 +5,7 @@ An extensible, lightweight, and zero-dependency CLI tool for generating individu
 
 ![GitHub Tag](https://img.shields.io/github/v/tag/nunoguevara/elixare?style=flat-square&label=version)
 ![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/nunoguevara/elixare/release.yml?style=flat-square)
+![GitHub License](https://img.shields.io/github/license/nunoguevara/elixare?style=flat-square&logo=Apache&logoColor=%23D22128)
 
 ## Features
 - Zero third-party dependencies
