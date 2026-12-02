@@ -7,10 +7,13 @@ An extensible, lightweight, and zero-dependency CLI tool for generating individu
 ![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/nunoguevara/elixare/release.yml?style=flat-square)
 
 ## Features
-- Lightweight
-- Blazing fast
-- Minimalist
-- Extension support through source code editing
+- Zero third-party dependencies
+- Built-in language templates
+- Custom template extensions
+- File generation
+- Stdout support
+- Protection against overwriting existing file
+- Pretty lightweight base build
 
 ## Development Status
 This project is currently in early development. Its core functionality is available, but the project is still evolving.
