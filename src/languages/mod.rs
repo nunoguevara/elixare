@@ -16,7 +16,7 @@ pub mod typescript;
 
 use std::collections::HashMap;
 use std::fs;
-use std::io::Write;
+use std::io::{self, Write};
 
 use crate::status::Status;
 
@@ -55,7 +55,7 @@ pub fn get_generator(language: &str) -> Result<Generator, Status> {
 pub fn write_stdout(language: &str) -> Result<(), Status> {
     let source = get_generator(&language)?;
     
-    print!("{}", source());
+    io::stdout().write_all(source().as_bytes()).map_err(|_| Status::WriteFailure)?;
     Ok(())
 }
 
