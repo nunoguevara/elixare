@@ -11,6 +11,7 @@ pub mod kotlin;
 pub mod odin;
 pub mod python;
 pub mod rust;
+pub mod typescript;
 
 use std::collections::HashMap;
 use std::fs;
@@ -33,6 +34,7 @@ pub fn registry() -> HashMap<&'static str, Generator> {
         ("--python", python::generate),
         ("--odin", odin::generate),
         ("--rust", rust::generate),
+        ("--ts", typescript::generate),
     ])
 }
 
