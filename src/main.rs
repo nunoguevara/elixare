@@ -10,10 +10,6 @@ use crate::status::Status;
 fn main() -> ExitCode {
     match run::run() {
         Ok(()) => ExitCode::SUCCESS,
-        Err(Status::InsufficientArgs) => {
-            eprintln!("ERROR: Please specify an argument or use --help.");
-            ExitCode::from(Status::InsufficientArgs as u8)
-        },
         Err(Status::InvalidLanguage) => {
             eprintln!("ERROR: Not an available language, use --lang to display officially available languages, or --custom-lang for user-extended supported language(s).");
             ExitCode::from(Status::InvalidLanguage as u8)

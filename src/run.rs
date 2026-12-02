@@ -27,7 +27,7 @@ pub fn run() -> Result<(), Status> {
         return Ok(());
     }
 
-    let language: &str = args.get(1)?;
+    let language: &str = args.get(1).expect("Insufficient argument");
     let filename: &str = args.get(2).ok_or(Status::NoName)?;
     
     if filename == "-" {
