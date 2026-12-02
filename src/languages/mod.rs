@@ -50,6 +50,8 @@ pub fn write_stdout(language: &str) -> Result<(), Status> {
     let source = get_generator(&language)?;
     
     print!("{}", source());
+
+    Ok(())
 }
 
 pub fn write_file(name: &str, language: &str) -> Result<(), Status> {
