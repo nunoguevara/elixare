@@ -1,6 +1,8 @@
 # elixare
-An extensible and lightweight boilerplate generator that can also be used
-out-of-the-box for both convenience and control.
+An extensible, convenient, lightweight, and zero dependencies template-based static file generator
+written in Rust.
+
+![CLI Demo](misc/elixare.gif)
 
 ![GitHub Tag](https://img.shields.io/github/v/tag/nunoguevara/elixare?style=flat-square&label=version)
 ![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/nunoguevara/elixare/release.yml?style=flat-square)
