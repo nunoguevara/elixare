@@ -36,5 +36,5 @@ pub fn run() -> Result<(), Status> {
     };
 
     languages::write_file(&filename, &language)?;
-    return Ok(());
+    Ok(())
 }

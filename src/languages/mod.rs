@@ -56,7 +56,6 @@ pub fn write_stdout(language: &str) -> Result<(), Status> {
     let source = get_generator(&language)?;
     
     print!("{}", source());
-
     Ok(())
 }
 
@@ -66,5 +65,5 @@ pub fn write_file(name: &str, language: &str) -> Result<(), Status> {
     let mut file = fs::File::create_new(&name).map_err(|_| Status::CreationFailure)?;
 
     file.write_all(source().as_bytes()).map_err(|_| Status::WriteFailure)?;
-    return Ok(());
+    Ok(())
 }
