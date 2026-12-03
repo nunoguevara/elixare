@@ -20,16 +20,6 @@ An extensible, lightweight, and zero-dependency CLI tool for generating individu
 - Limited to single-file creation rather than a complete project structure
 - Limited to static text format rather than dynamic
 
-## Usage
-You can use it to generate a single file with the chosen template:
-```shell
-elixare --js script.js
-```
-Or output it into stdout to support piping using `-` as the file name:
-```shell
-elixare --js - > script.js
-```
-
 ## Installation
 For the installation, you'll need:
 - rustc (v1.80.0+)
@@ -46,6 +36,16 @@ cargo install elixare
 git clone --depth 1 https://github.com/nunoguevara/elixare.git
 cd elixare
 cargo install --path .
+```
+
+## Usage
+You can use it to generate a single file with the chosen template:
+```shell
+elixare --js script.js
+```
+Or output it into stdout to support piping using `-` as the file name:
+```shell
+elixare --js - > script.js
 ```
 
 ## Extension
