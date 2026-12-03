@@ -1,6 +1,6 @@
 # Manual
-This is the official guidebook on how to add your custom file 
-generation template into the executable. It is recommended to use the "Build from the source method" to perform these modifications. 
+This manual will help and guide you through the process of writing your own custom extension.
+It is recommended to use "Build from the source" method to perform these modifications.
 
 ## Important Notes
 User's extensions take precedence over built-in language modules. So, if an extension has `--cpp` as a key, it would take the priority instead of
