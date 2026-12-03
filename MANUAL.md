@@ -110,8 +110,9 @@ An entry is defined or started with open parenthesis and ended with close parent
 while `my_rust::generate` is defined as `mod_name::function` which basically call a function from a specific module (in this case, generate from my_rust.rs) to run.
 
 ## Step 6
-The last step, you can run:
+For the last step, you have to navigate to the repo's root directory.
+Then, you can build and install it with cargo:
 ```shell
 cargo install --path .
 ```
-To build and install it.
+Now, your custom extension is built into the binary, and you can pass it as an argument.
