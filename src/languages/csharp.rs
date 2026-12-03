@@ -7,7 +7,7 @@ namespace Project
     {
         static void Main(string[] args)
         {
-            Connsole.WriteLine("Hello world!");
+            Console.WriteLine("Hello world!");
         }
     }
 }
