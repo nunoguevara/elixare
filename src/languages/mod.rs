@@ -4,6 +4,7 @@ pub mod c;
 pub mod cobol;
 pub mod cpp;
 pub mod csharp;
+pub mod csharp9;
 pub mod go;
 pub mod java;
 pub mod java21;
@@ -29,6 +30,7 @@ pub fn registry() -> HashMap<&'static str, Generator> {
         ("--cobol", cobol::generate as Generator),
         ("--cpp", cpp::generate),
         ("--csharp", csharp::generate),
+        ("--csharp9", csharp9::generate),
         ("--go", go::generate),
         ("--java", java::generate),
         ("--java21", java21::generate),

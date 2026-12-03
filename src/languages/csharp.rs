@@ -1,9 +1,15 @@
 pub(super) fn generate() -> &'static str {
-r#"Main();
+r#"using System;
 
-void Main()
+namespace Project
 {
-    Console.WriteLine("Hello world!");
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Connsole.WriteLine("Hello world!");
+        }
+    }
 }
 "#
 }
