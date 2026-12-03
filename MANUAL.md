@@ -1,6 +1,7 @@
 # Manual
-This manual will help and guide you through the process of writing your own custom extension.
-It is mandatory to use "Building from Source" method from the [README](README.md#building-from-source) to perform these modifications.
+This manual will help and guide you through the process of writing your own custom extensions.
+
+Building elixare from source is required to add custom extensions. See the [Building from Source](README.md#building-from-source) section in the README for instructions
 
 ## Important Notes
 User's extensions take precedence over built-in language modules. So, if an extension has `--cpp` as a key, it would take the priority instead of
