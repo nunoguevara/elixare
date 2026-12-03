@@ -31,7 +31,7 @@ To install it, you can use the following methods below:
 cargo install elixare
 ```
 
-### Building from source
+### Building from Source
 ```shell
 git clone --depth 1 https://github.com/nunoguevara/elixare.git
 cd elixare

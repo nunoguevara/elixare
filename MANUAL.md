@@ -1,6 +1,6 @@
 # Manual
 This manual will help and guide you through the process of writing your own custom extension.
-It is mandatory to use "Building from source" method from the [README](.README.md#building-from-source) to perform these modifications.
+It is mandatory to use "Building from Source" method from the [README](README.md#building-from-source) to perform these modifications.
 
 ## Important Notes
 User's extensions take precedence over built-in language modules. So, if an extension has `--cpp` as a key, it would take the priority instead of
