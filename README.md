@@ -16,12 +16,16 @@ An extensible, lightweight, and zero-dependency CLI tool for generating individu
 - Protection against overwriting existing file
 - Pretty lightweight base build
 
+## Limitations
+- Single-file creation only
+- Static file content only
+
 ## Usage
 You can use it to generate a single file with the chosen template:
 ```shell
 elixare --js script.js
 ```
-Or output it into stdout to support piping:
+Or output it into stdout to support piping using `-` as the file name:
 ```shell
 elixare --js - > script.js
 ```
