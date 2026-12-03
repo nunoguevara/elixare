@@ -17,8 +17,8 @@ An extensible, lightweight, and zero-dependency CLI tool for generating individu
 - Pretty lightweight base build
 
 ## Limitations
-- Single-file creation only
-- Static file content only
+- Limited to single-file creation rather than a complete project structure
+- Limited to static text format rather than dynamic
 
 ## Usage
 You can use it to generate a single file with the chosen template:
