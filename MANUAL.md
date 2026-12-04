@@ -9,7 +9,7 @@ built-in `--cpp` argument. However, the main 4 utils command have the highest pr
 precedence.
 
 ## Step 1
-Step 1, you may navigate to the [custom folder](./src/languages/custom) inside src/languages, and you can find mod.rs for the custom registry.
+Navigate to the [custom folder](./src/languages/custom) inside `src/languages`, and you can find `mod.rs` where the custom registry is.
 You can also find `example.rs` as an existing template with the documentation on how you can insert or add your own template. 
 
 Inside of `mod.rs`:
