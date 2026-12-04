@@ -14,8 +14,8 @@ You can also find `example.rs` as an existing template with the documentation on
 
 Inside of `mod.rs`:
 ```rust
-/* You can add or append pub(super) mod your_boilerplate_name; so the register and the progam
-   recognize it (NECESSARY) */
+/* You can add or append pub(super) mod your_boilerplate_name; so the register and the program
+   recognizes it (NECESSARY). */
 pub(super) mod example;
 
 use std::collections::HashMap;
@@ -27,8 +27,8 @@ pub fn registry() -> HashMap<&'static str, Generator> {
         /* You can add or append your boilerplate to the registry with the following format
            "--example" for the option or argument to invoke it
            "example::generate" for the invocation of the boilerplate template you've provided, 
-           you may change the "exanple" to match your file name that defines the boilerplate 
-           (NECESSARY) */
+           you may change the "example" to match your file name that defines the boilerplate 
+           (NECESSARY). */
         ("--example", example::generate as Generator), 
     ])
 }
@@ -36,7 +36,7 @@ pub fn registry() -> HashMap<&'static str, Generator> {
 
 Inside of `example.rs`:
 ```rust
-// This is an example, you can just copy this file and modify to your liking
+// This is an example, you can just copy this file and modify it to your liking
 // You can also remove these comments
 pub(super) fn generate() -> &'static str {
 // You can add your custom boilerplate in between the r#" "#
