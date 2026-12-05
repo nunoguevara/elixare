@@ -8,7 +8,7 @@ User's extensions take precedence over built-in language modules. So, if an exte
 built-in `--cpp` argument. However, the main 4 utils command have the highest priority, meaning no extensions can "override" it or take
 precedence.
 
-## Terminology
+### Terminology
 - **Extensions**      :       Extensions are user-made contents or templates to extend the available language pools by editing the source code.
 - **Entries**         :       Entries are defined or started with an open parenthesis, and ended with a close parenthesis followed by a comma. 
 
