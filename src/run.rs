@@ -4,7 +4,7 @@ use crate::languages;
 use crate::miscellaneous;
 use crate::status::Status;
 
-pub fn run() -> Result<(), Status> {
+pub(super) fn run() -> Result<(), Status> {
     let args: Vec<String> = env::args().collect();
 
     if args.len() < 2 || args[1] == "--help" || args[1] == "-h" {
