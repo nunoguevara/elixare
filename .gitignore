@@ -4,3 +4,6 @@ Cargo.lock
 /target/
 
 /src/main
+
+# To be removed
+/src/lib.rs 
