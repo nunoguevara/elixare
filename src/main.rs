@@ -23,7 +23,7 @@ fn main() -> ExitCode {
             ExitCode::from(Status::CreationFailure as u8)
         },
         Err(Status::WriteFailure) => {
-            eprintln!("ERROR: Failed to write on the file.");
+            eprintln!("ERROR: Failed to write the content.");
             ExitCode::from(Status::WriteFailure as u8)
         },
     }
