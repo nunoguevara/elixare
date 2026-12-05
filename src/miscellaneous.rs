@@ -1,6 +1,6 @@
 use crate::languages;
 
-pub fn help() {
+pub(super) fn help() {
     println!("Usage: elixare[EXE] [OPTIONS/LANGUAGE] [FILENAME]                               ");
     println!("                                                                                ");
     println!("Options:                                                                        ");
@@ -34,7 +34,7 @@ pub fn custom_lang() {
     }
 }
 
-pub fn version() {
+pub(super) fn version() {
     println!("elixare v{}", env!("CARGO_PKG_VERSION"));
     println!("(c) 2026 Nuno G. Permana");
     println!("Licensed under Apache License 2.0");
