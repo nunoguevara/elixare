@@ -9,7 +9,7 @@ built-in `--cpp` argument. However, the main 4 utils command have the highest pr
 precedence.
 
 ## Terminology
-- **Extensions**      :       Extensions are user-made contents or templates to extend the available language pools through editing the source code.
+- **Extensions**      :       Extensions are user-made contents or templates to extend the available language pools by editing the source code.
 - **Entries**         :       Entries are defined or started with an open parenthesis, and ended with a close parenthesis followed by a comma. 
 
 ## Step 1
