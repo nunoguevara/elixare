@@ -46,7 +46,7 @@ pub(super) fn registry() -> HashMap<&'static str, Generator> {
     ])
 }
 
-pub(super) fn get_generator(language: &str) -> Result<Generator, Status> {
+pub fn get_generator(language: &str) -> Result<Generator, Status> {
     if let Some(generator) = custom::registry().get(language) {
         return Ok(*generator);
     }
@@ -58,14 +58,14 @@ pub(super) fn get_generator(language: &str) -> Result<Generator, Status> {
     Err(Status::InvalidLanguage)
 }
 
-pub(super) fn write_stdout(language: &str) -> Result<(), Status> {
+pub fn write_stdout(language: &str) -> Result<(), Status> {
     let source = get_generator(&language)?;
     
     io::stdout().write_all(source().as_bytes()).map_err(|_| Status::WriteFailure)?;
     Ok(())
 }
 
-pub(super) fn write_file(name: &str, language: &str) -> Result<(), Status> {
+pub fn write_file(name: &str, language: &str) -> Result<(), Status> {
     let source = get_generator(&language)?;
 
     let mut file = fs::File::create_new(&name).map_err(|_| Status::CreationFailure)?;
