@@ -1,5 +1,5 @@
 # elixare
-An extensible, lightweight, and zero-dependency CLI tool for generating individual files from static templates or boilerplate.
+An extensible, lightweight, and zero-third-party-dependency CLI tool for generating individual files from static templates or boilerplate.
 
 ![CLI Demo](misc/elixare.gif)
 
@@ -14,7 +14,6 @@ An extensible, lightweight, and zero-dependency CLI tool for generating individu
 - File generation
 - Stdout support
 - Protection against overwriting existing file
-- Pretty lightweight base build
 
 ## Limitations
 - Limited to single-file creation rather than a complete project structure
