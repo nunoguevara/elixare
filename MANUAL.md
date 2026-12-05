@@ -52,10 +52,10 @@ r#"
 
 ## Step 2
 After you found two of the files and verify the content, you can now copy the `example.rs` and rename it into `your_file.rs`
-with `snake_case` as the naming convention. In this case, I'd name it as `my_rust.rs` 
+using `snake_case` as the naming convention. In this case, I'd name it as `my_rust.rs` 
 
 ## Step 3
-After copying, you can look at inside the file (in this case, it's `my_rust.rs`) and edit the paragraph between `r#"` and `"#` to add your custom
+After copying, you can look inside the file (in this case, it's `my_rust.rs`) and edit the empty lines between `r#"` and `"#` to add your custom
 boilerplate. You can also remove the comments if you think it's a clutter (the ones started with `/`). For example:
 ```rust
 pub(super) fn generate() -> &'static str {
@@ -65,12 +65,11 @@ r#"fn main() {
 "#
 }
 ```
-
 It doesn't have to be a boilerplate, so feel free to use it to generate your own template or artifact as long as it's valid
 for the interfaces!
 
 ## Step 4
-You can load your own template to the dedicated registry built for user extension, it's located on [src/languages/custom/mod.rs](./src/languages/custom/mod.rs).
+You can load your own template to the dedicated registry built for user extensions, it's located on [src/languages/custom/mod.rs](./src/languages/custom/mod.rs).
 You can do it by adding `pub(super) mod your_filename_without_file_extension;` on top of the `mod.rs` like this:
 ```rust
 pub(super) mod example;
@@ -106,7 +105,9 @@ pub fn registry() -> HashMap<&'static str, Generator> {
 }
 ```
 Here I don't need to add "as Generator" since the first entry already has it, but if you are going to remove `example`, you may need to add `as Generator` to your top-most entry. 
-You also need to add a comma after every entry even for the last one. If we look at the code further, `("--my_rust", my_rust::generate)`, each part has its own functionality.
+You also need to add a comma after every entry even for the last one.
+
+If we look at the code further, `("--my_rust", my_rust::generate)`, each part has its own functionality.
 An entry is defined or started with open parenthesis and ended with close parenthesis with comma as a separator between entries. `"--my_rust"` here defines the "key" or the "command" or specific argument so you can run it with `elixare --my_rust file.rs`, 
 while `my_rust::generate` is defined as `mod_name::function` which basically call a function from a specific module (in this case, generate from my_rust.rs) to run.
 
