@@ -8,6 +8,9 @@ User's extensions take precedence over built-in language modules. So, if an exte
 built-in `--cpp` argument. However, the main 4 utils command have the highest priority, meaning no extensions can "override" it or take
 precedence.
 
+## Glossary
+Entry   :   An entry is defined or started with an open parenthesis, and ended with a close parenthesis followed by a comma. 
+
 ## Step 1
 Navigate to the [custom folder](./src/languages/custom) inside `src/languages`, and you can find `mod.rs` where the custom registry is.
 You can also find `example.rs` as an existing template with the documentation on how you can insert or add your own template. 
@@ -104,12 +107,11 @@ pub fn registry() -> HashMap<&'static str, Generator> {
     ])
 }
 ```
-Here I don't need to add "as Generator" since the first entry already has it, but if you are going to remove `example`, you may need to add `as Generator` to your top-most entry. 
-You also need to add a comma after every entry even for the last one.
+Here I don't need to add "as Generator" since the first entry already has it, but if you are going to remove `example`, you may need to add `as Generator` to your top-most entry. You also need to add a comma after every entry even for the last one.
 
-If we look at the code further, `("--my_rust", my_rust::generate)`, each part has its own functionality.
-An entry is defined or started with open parenthesis and ended with close parenthesis with comma as a separator between entries. `"--my_rust"` here defines the "key" or the "command" or specific argument so you can run it with `elixare --my_rust file.rs`, 
-while `my_rust::generate` is defined as `mod_name::function` which basically call a function from a specific module (in this case, generate from my_rust.rs) to run.
+If we look closer at the code, `("--my_rust", my_rust::generate)`, each part has its own functionality:
+`"--my_rust"` here defines the key, the command, or the specific argument, allowing you to run it with `elixare --my_rust file.rs`.
+Meanwhile, `my_rust::generate` is defined as `mod_name::function`, which basically calls a function from a specific module (in this case, `generate` from `my_rust.rs`) to run.
 
 ## Step 6
 For the last step, you have to navigate to the repo's root directory.
