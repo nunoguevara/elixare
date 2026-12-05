@@ -43,9 +43,12 @@ You can use it to generate a single file with the chosen template:
 ```shell
 elixare --js script.js
 ```
-Or output it into stdout to support piping using `-` as the file name:
+Or output it into stdout to support redirecting and piping using `-` as the file name:
 ```shell
 elixare --js - > script.js
+```
+```shell
+elixare --js - | cat
 ```
 
 ## Extension
