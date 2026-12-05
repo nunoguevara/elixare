@@ -25,7 +25,7 @@ use crate::status::Status;
 
 type Generator = fn() -> &'static str;
 
-pub fn registry() -> HashMap<&'static str, Generator> { 
+pub(super) fn registry() -> HashMap<&'static str, Generator> { 
     HashMap::from([
         ("--c", c::generate as Generator),
         ("--cobol", cobol::generate as Generator),
@@ -46,7 +46,7 @@ pub fn registry() -> HashMap<&'static str, Generator> {
     ])
 }
 
-pub fn get_generator(language: &str) -> Result<Generator, Status> {
+pub(super) fn get_generator(language: &str) -> Result<Generator, Status> {
     if let Some(generator) = custom::registry().get(language) {
         return Ok(*generator);
     }
@@ -58,14 +58,14 @@ pub fn get_generator(language: &str) -> Result<Generator, Status> {
     Err(Status::InvalidLanguage)
 }
 
-pub fn write_stdout(language: &str) -> Result<(), Status> {
+pub(super) fn write_stdout(language: &str) -> Result<(), Status> {
     let source = get_generator(&language)?;
     
     io::stdout().write_all(source().as_bytes()).map_err(|_| Status::WriteFailure)?;
     Ok(())
 }
 
-pub fn write_file(name: &str, language: &str) -> Result<(), Status> {
+pub(super) fn write_file(name: &str, language: &str) -> Result<(), Status> {
     let source = get_generator(&language)?;
 
     let mut file = fs::File::create_new(&name).map_err(|_| Status::CreationFailure)?;
