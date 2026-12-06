@@ -34,7 +34,7 @@ pub fn registry() -> HashMap<&'static str, Generator> {
     HashMap::from([
         /* You can add or append your boilerplate to the registry with the following format
            "--example" for the option or argument to invoke it
-           "example::generate" for the invocation of the boilerplate template you've provided, 
+           "example::generate" for the function reference of the boilerplate template you've provided, 
            you may change the "example" to match your file name that defines the boilerplate 
            (NECESSARY). */
         ("--example", example::generate as Generator), 
