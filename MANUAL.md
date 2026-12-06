@@ -5,8 +5,8 @@ Building elixare from source is required to add custom extensions. See the [Buil
 
 ## Important Notes
 User's extensions take precedence over built-in language modules. So, if an extension has `--cpp` as a key, it would take the priority instead of
-built-in `--cpp` argument. However, the main 4 utils command have the highest priority, meaning no extensions can "override" it or take
-precedence. Furthermore, it's strongly advised to avoid duplicate identifiers.
+built-in `--cpp` argument. However, the four reserved utility commands (`--help/-h`, `--custom-lang/-cl`, `--lang/-l`, and `--version/-v`) always take precedence over custom extensions.
+Furthermore, it's strongly advised to avoid duplicate identifiers.
 
 ### Requirements
 - `rustc` v1.80.0
