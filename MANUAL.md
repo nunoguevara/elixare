@@ -8,6 +8,10 @@ User's extensions take precedence over built-in language modules. So, if an exte
 built-in `--cpp` argument. However, the main 4 utils command have the highest priority, meaning no extensions can "override" it or take
 precedence.
 
+### Requirements
+- `rustc` v1.80.0
+- `cargo`
+
 ### Terminology
 - **Extensions**      :       Extensions are user-made contents or templates to extend the available language pools by editing the source code.
 - **Entries**         :       Entries are defined or started with an open parenthesis, and ended with a close parenthesis followed by a comma. 
@@ -120,4 +124,4 @@ Then, you can build and install it with cargo:
 ```shell
 cargo install --path .
 ```
-Now, your custom extension is built into the binary, and you can pass it as an argument.
+If the steps are being done properly, your custom extension is built into the binary, and you can pass it as an argument.
