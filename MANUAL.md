@@ -6,7 +6,7 @@ Building elixare from source is required to add custom extensions. See the [Buil
 ## Important Notes
 User's extensions take precedence over built-in language modules. So, if an extension has `--cpp` as a key, it would take the priority instead of
 built-in `--cpp` argument. However, the main 4 utils command have the highest priority, meaning no extensions can "override" it or take
-precedence.
+precedence. Furthermore, it's strongly advised to avoid duplicate identifiers.
 
 ### Requirements
 - `rustc` v1.80.0
@@ -63,7 +63,7 @@ After you found two of the files and verify the content, you can now copy the `e
 using `snake_case` as the naming convention. In this case, I'd name it as `my_rust.rs` 
 
 ## Step 3
-After copying, you can look inside the file (in this case, it's `my_rust.rs`) and edit the empty lines between `r#"` and `"#` to add your custom
+After copying, you can open the file (in this case, it's `my_rust.rs`) and edit the empty lines between `r#"` and `"#` to add your custom
 boilerplate. You can also remove the comments if you think it's a clutter (the ones started with `/`). For example:
 ```rust
 pub(super) fn generate() -> &'static str {
@@ -73,8 +73,7 @@ r#"fn main() {
 "#
 }
 ```
-It doesn't have to be a boilerplate, so feel free to use it to generate your own template or artifact as long as it's valid
-for the interfaces!
+It doesn't have to be a boilerplate, so feel free to use it to generate your own template or artifact as long as it matches the expected function signature!
 
 ## Step 4
 You can load your own template to the dedicated registry built for user extensions, it's located on [src/languages/custom/mod.rs](./src/languages/custom/mod.rs).
@@ -112,7 +111,7 @@ pub fn registry() -> HashMap<&'static str, Generator> {
     ])
 }
 ```
-Here I don't need to add "as Generator" since the first entry already has it, but if you are going to remove `example`, you may need to add `as Generator` to your top-most entry. You also need to add a comma after every entry even for the last one.
+Here I don't need to add "as Generator" since the first entry already has it, but if you are going to remove `example`, you need to add `as Generator` to your top-most entry. You also need to add a comma after every entry, even for the last one.
 
 If we look closer at the code, `("--my_rust", my_rust::generate)`, each part has its own functionality:
 `"--my_rust"` here defines the key, the command, or the specific argument, allowing you to run it with `elixare --my_rust file.rs`.
