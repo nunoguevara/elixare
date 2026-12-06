@@ -22,8 +22,8 @@ An extensible, lightweight, and zero-third-party-dependency CLI tool for generat
 
 ## Installation
 For the installation, you'll need:
-- rustc (v1.80.0+)
-- cargo
+- `rustc` (v1.80.0+)
+- `cargo`
 
 To install it, you can use the following methods below:
 ### Cargo
