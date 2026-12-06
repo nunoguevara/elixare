@@ -16,6 +16,7 @@ An extensible, lightweight, and zero-third-party-dependency CLI tool for generat
 - Protection against overwriting existing file
 
 ## Limitations
+- Not a full-fledged scaffolding CLI app
 - Limited to single-file creation rather than a complete project structure
 - Limited to static text format rather than dynamic
 
